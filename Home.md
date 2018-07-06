@@ -14,9 +14,10 @@ Network Emulator settings:
 Gossip Protocol Settings:	
 
 ```
-gossipPeriod = 300 ms	pingTime = 1000;	syncTime = 30.000 ms	
-maxGossipRecipients = 3	pingTimeout = 100;	syncTimeout = 5.000 ms	
-maxGossipSends = 2 * log2(N)	K * = 3	maxSuspectTime = 30.000 ms	
+Gossip Protocol Settings:          Failure Detector settings:          Cluster Membership Settings:
+gossipPeriod = 300 ms	           pingTime = 1000;	               syncTime = 30.000 ms	
+maxGossipRecipients = 3	           pingTimeout = 100;	               syncTimeout = 5.000 ms	
+maxGossipSends = 2 * log2(N)	   K * = 3	                       maxSuspectTime = 30.000 ms	
 ```
 			
 Test Setting			
