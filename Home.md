@@ -45,7 +45,7 @@ Cluster Membership Dissemination
 
 ## Gossip
 
-![image](https://user-images.githubusercontent.com/1706296/42383013-ad60a12e-813e-11e8-834f-c5a267aa45b3.png)
+![image](https://user-images.githubusercontent.com/1706296/42383093-eceb821e-813e-11e8-9762-786072414db7.png)
 
 **Configuration**
 ```			
