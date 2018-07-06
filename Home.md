@@ -1,3 +1,9 @@
+
+## Failure Detector:
+---
+
+![image](https://user-images.githubusercontent.com/1706296/42381592-39b23674-813a-11e8-8881-74a332618334.png)
+
 ***Configuration***
 			
 ***Environment:***	Network Emulator settings:		
@@ -21,9 +27,7 @@ Started Components:	Network Emulator
 	Failure Detector		
 			
 **Failure detection**
-	
-![image](https://user-images.githubusercontent.com/1706296/42381592-39b23674-813a-11e8-8881-74a332618334.png)
-		
+			
 | Number of nodes (N) | Time (ms)| traffic per node (bytes/sec) |	overall traffic (bytes/sec) |
 |:------------------- | -------- | ---------------------------- | ---------------------------------:|
 | 5   |	1440 | 1949,13 | 7834,1
